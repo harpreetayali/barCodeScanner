@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		109EA3092ADA77D000C4C144 /* BarCodeScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */; };
+		109EA30B2ADA77D000C4C144 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA30A2ADA77D000C4C144 /* ContentView.swift */; };
+		109EA30D2ADA77D100C4C144 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 109EA30C2ADA77D100C4C144 /* Assets.xcassets */; };
+		109EA3102ADA77D100C4C144 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 109EA30F2ADA77D100C4C144 /* Preview Assets.xcassets */; };
+		109EA31A2ADA77D200C4C144 /* BarCodeScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3192ADA77D200C4C144 /* BarCodeScannerTests.swift */; };
+		109EA3242ADA77D200C4C144 /* BarCodeScannerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3232ADA77D200C4C144 /* BarCodeScannerUITests.swift */; };
+		109EA3262ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3252ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		109EA3162ADA77D200C4C144 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 109EA2FD2ADA77D000C4C144 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 109EA3042ADA77D000C4C144;
+			remoteInfo = BarCodeScanner;
+		};
+		109EA3202ADA77D200C4C144 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 109EA2FD2ADA77D000C4C144 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 109EA3042ADA77D000C4C144;
+			remoteInfo = BarCodeScanner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		109EA3052ADA77D000C4C144 /* BarCodeScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarCodeScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerApp.swift; sourceTree = "<group>"; };
+		109EA30A2ADA77D000C4C144 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		109EA30C2ADA77D100C4C144 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		109EA30F2ADA77D100C4C144 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		109EA3152ADA77D200C4C144 /* BarCodeScannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarCodeScannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		109EA3192ADA77D200C4C144 /* BarCodeScannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerTests.swift; sourceTree = "<group>"; };
+		109EA31F2ADA77D200C4C144 /* BarCodeScannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarCodeScannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		109EA3232ADA77D200C4C144 /* BarCodeScannerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerUITests.swift; sourceTree = "<group>"; };
+		109EA3252ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		109EA3022ADA77D000C4C144 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA3122ADA77D200C4C144 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA31C2ADA77D200C4C144 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		109EA2FC2ADA77D000C4C144 = {
+			isa = PBXGroup;
+			children = (
+				109EA3072ADA77D000C4C144 /* BarCodeScanner */,
+				109EA3182ADA77D200C4C144 /* BarCodeScannerTests */,
+				109EA3222ADA77D200C4C144 /* BarCodeScannerUITests */,
+				109EA3062ADA77D000C4C144 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		109EA3062ADA77D000C4C144 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				109EA3052ADA77D000C4C144 /* BarCodeScanner.app */,
+				109EA3152ADA77D200C4C144 /* BarCodeScannerTests.xctest */,
+				109EA31F2ADA77D200C4C144 /* BarCodeScannerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		109EA3072ADA77D000C4C144 /* BarCodeScanner */ = {
+			isa = PBXGroup;
+			children = (
+				109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */,
+				109EA30A2ADA77D000C4C144 /* ContentView.swift */,
+				109EA30C2ADA77D100C4C144 /* Assets.xcassets */,
+				109EA30E2ADA77D100C4C144 /* Preview Content */,
+			);
+			path = BarCodeScanner;
+			sourceTree = "<group>";
+		};
+		109EA30E2ADA77D100C4C144 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				109EA30F2ADA77D100C4C144 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		109EA3182ADA77D200C4C144 /* BarCodeScannerTests */ = {
+			isa = PBXGroup;
+			children = (
+				109EA3192ADA77D200C4C144 /* BarCodeScannerTests.swift */,
+			);
+			path = BarCodeScannerTests;
+			sourceTree = "<group>";
+		};
+		109EA3222ADA77D200C4C144 /* BarCodeScannerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				109EA3232ADA77D200C4C144 /* BarCodeScannerUITests.swift */,
+				109EA3252ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift */,
+			);
+			path = BarCodeScannerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		109EA3042ADA77D000C4C144 /* BarCodeScanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 109EA3292ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScanner" */;
+			buildPhases = (
+				109EA3012ADA77D000C4C144 /* Sources */,
+				109EA3022ADA77D000C4C144 /* Frameworks */,
+				109EA3032ADA77D000C4C144 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BarCodeScanner;
+			productName = BarCodeScanner;
+			productReference = 109EA3052ADA77D000C4C144 /* BarCodeScanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		109EA3142ADA77D200C4C144 /* BarCodeScannerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 109EA32C2ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScannerTests" */;
+			buildPhases = (
+				109EA3112ADA77D200C4C144 /* Sources */,
+				109EA3122ADA77D200C4C144 /* Frameworks */,
+				109EA3132ADA77D200C4C144 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				109EA3172ADA77D200C4C144 /* PBXTargetDependency */,
+			);
+			name = BarCodeScannerTests;
+			productName = BarCodeScannerTests;
+			productReference = 109EA3152ADA77D200C4C144 /* BarCodeScannerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		109EA31E2ADA77D200C4C144 /* BarCodeScannerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 109EA32F2ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScannerUITests" */;
+			buildPhases = (
+				109EA31B2ADA77D200C4C144 /* Sources */,
+				109EA31C2ADA77D200C4C144 /* Frameworks */,
+				109EA31D2ADA77D200C4C144 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				109EA3212ADA77D200C4C144 /* PBXTargetDependency */,
+			);
+			name = BarCodeScannerUITests;
+			productName = BarCodeScannerUITests;
+			productReference = 109EA31F2ADA77D200C4C144 /* BarCodeScannerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		109EA2FD2ADA77D000C4C144 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					109EA3042ADA77D000C4C144 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					109EA3142ADA77D200C4C144 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 109EA3042ADA77D000C4C144;
+					};
+					109EA31E2ADA77D200C4C144 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 109EA3042ADA77D000C4C144;
+					};
+				};
+			};
+			buildConfigurationList = 109EA3002ADA77D000C4C144 /* Build configuration list for PBXProject "BarCodeScanner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 109EA2FC2ADA77D000C4C144;
+			productRefGroup = 109EA3062ADA77D000C4C144 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				109EA3042ADA77D000C4C144 /* BarCodeScanner */,
+				109EA3142ADA77D200C4C144 /* BarCodeScannerTests */,
+				109EA31E2ADA77D200C4C144 /* BarCodeScannerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		109EA3032ADA77D000C4C144 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				109EA3102ADA77D100C4C144 /* Preview Assets.xcassets in Resources */,
+				109EA30D2ADA77D100C4C144 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA3132ADA77D200C4C144 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA31D2ADA77D200C4C144 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		109EA3012ADA77D000C4C144 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				109EA30B2ADA77D000C4C144 /* ContentView.swift in Sources */,
+				109EA3092ADA77D000C4C144 /* BarCodeScannerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA3112ADA77D200C4C144 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				109EA31A2ADA77D200C4C144 /* BarCodeScannerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		109EA31B2ADA77D200C4C144 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				109EA3262ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift in Sources */,
+				109EA3242ADA77D200C4C144 /* BarCodeScannerUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		109EA3172ADA77D200C4C144 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 109EA3042ADA77D000C4C144 /* BarCodeScanner */;
+			targetProxy = 109EA3162ADA77D200C4C144 /* PBXContainerItemProxy */;
+		};
+		109EA3212ADA77D200C4C144 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 109EA3042ADA77D000C4C144 /* BarCodeScanner */;
+			targetProxy = 109EA3202ADA77D200C4C144 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		109EA3272ADA77D200C4C144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		109EA3282ADA77D200C4C144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		109EA32A2ADA77D200C4C144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarCodeScanner/Preview Content\"";
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		109EA32B2ADA77D200C4C144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BarCodeScanner/Preview Content\"";
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		109EA32D2ADA77D200C4C144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScannerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarCodeScanner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarCodeScanner";
+			};
+			name = Debug;
+		};
+		109EA32E2ADA77D200C4C144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScannerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BarCodeScanner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BarCodeScanner";
+			};
+			name = Release;
+		};
+		109EA3302ADA77D200C4C144 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScannerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BarCodeScanner;
+			};
+			name = Debug;
+		};
+		109EA3312ADA77D200C4C144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48P68MQAH7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BarCodeScannerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BarCodeScanner;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		109EA3002ADA77D000C4C144 /* Build configuration list for PBXProject "BarCodeScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				109EA3272ADA77D200C4C144 /* Debug */,
+				109EA3282ADA77D200C4C144 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		109EA3292ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				109EA32A2ADA77D200C4C144 /* Debug */,
+				109EA32B2ADA77D200C4C144 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		109EA32C2ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScannerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				109EA32D2ADA77D200C4C144 /* Debug */,
+				109EA32E2ADA77D200C4C144 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		109EA32F2ADA77D200C4C144 /* Build configuration list for PBXNativeTarget "BarCodeScannerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				109EA3302ADA77D200C4C144 /* Debug */,
+				109EA3312ADA77D200C4C144 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 109EA2FD2ADA77D000C4C144 /* Project object */;
+}
