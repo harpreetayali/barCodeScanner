@@ -8,12 +8,16 @@
 
 /* Begin PBXBuildFile section */
 		109EA3092ADA77D000C4C144 /* BarCodeScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */; };
-		109EA30B2ADA77D000C4C144 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA30A2ADA77D000C4C144 /* ContentView.swift */; };
+		109EA30B2ADA77D000C4C144 /* BarCodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA30A2ADA77D000C4C144 /* BarCodeScannerView.swift */; };
 		109EA30D2ADA77D100C4C144 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 109EA30C2ADA77D100C4C144 /* Assets.xcassets */; };
 		109EA3102ADA77D100C4C144 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 109EA30F2ADA77D100C4C144 /* Preview Assets.xcassets */; };
 		109EA31A2ADA77D200C4C144 /* BarCodeScannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3192ADA77D200C4C144 /* BarCodeScannerTests.swift */; };
 		109EA3242ADA77D200C4C144 /* BarCodeScannerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3232ADA77D200C4C144 /* BarCodeScannerUITests.swift */; };
 		109EA3262ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3252ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift */; };
+		109EA3332ADA7E2E00C4C144 /* ScannerVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3322ADA7E2E00C4C144 /* ScannerVC.swift */; };
+		109EA3352ADA85BE00C4C144 /* ScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3342ADA85BE00C4C144 /* ScannerView.swift */; };
+		109EA3392ADB8AB900C4C144 /* Alert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA3382ADB8AB900C4C144 /* Alert.swift */; };
+		109EA33B2ADB8F1000C4C144 /* BarCodeScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109EA33A2ADB8F1000C4C144 /* BarCodeScannerViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,7 +40,7 @@
 /* Begin PBXFileReference section */
 		109EA3052ADA77D000C4C144 /* BarCodeScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarCodeScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerApp.swift; sourceTree = "<group>"; };
-		109EA30A2ADA77D000C4C144 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		109EA30A2ADA77D000C4C144 /* BarCodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerView.swift; sourceTree = "<group>"; };
 		109EA30C2ADA77D100C4C144 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		109EA30F2ADA77D100C4C144 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		109EA3152ADA77D200C4C144 /* BarCodeScannerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarCodeScannerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,6 +48,10 @@
 		109EA31F2ADA77D200C4C144 /* BarCodeScannerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarCodeScannerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		109EA3232ADA77D200C4C144 /* BarCodeScannerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerUITests.swift; sourceTree = "<group>"; };
 		109EA3252ADA77D200C4C144 /* BarCodeScannerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		109EA3322ADA7E2E00C4C144 /* ScannerVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerVC.swift; sourceTree = "<group>"; };
+		109EA3342ADA85BE00C4C144 /* ScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerView.swift; sourceTree = "<group>"; };
+		109EA3382ADB8AB900C4C144 /* Alert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Alert.swift; sourceTree = "<group>"; };
+		109EA33A2ADB8F1000C4C144 /* BarCodeScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,9 +103,13 @@
 			isa = PBXGroup;
 			children = (
 				109EA3082ADA77D000C4C144 /* BarCodeScannerApp.swift */,
-				109EA30A2ADA77D000C4C144 /* ContentView.swift */,
+				109EA30A2ADA77D000C4C144 /* BarCodeScannerView.swift */,
 				109EA30C2ADA77D100C4C144 /* Assets.xcassets */,
 				109EA30E2ADA77D100C4C144 /* Preview Content */,
+				109EA3322ADA7E2E00C4C144 /* ScannerVC.swift */,
+				109EA3342ADA85BE00C4C144 /* ScannerView.swift */,
+				109EA3382ADB8AB900C4C144 /* Alert.swift */,
+				109EA33A2ADB8F1000C4C144 /* BarCodeScannerViewModel.swift */,
 			);
 			path = BarCodeScanner;
 			sourceTree = "<group>";
@@ -257,7 +269,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				109EA30B2ADA77D000C4C144 /* ContentView.swift in Sources */,
+				109EA3392ADB8AB900C4C144 /* Alert.swift in Sources */,
+				109EA3332ADA7E2E00C4C144 /* ScannerVC.swift in Sources */,
+				109EA33B2ADB8F1000C4C144 /* BarCodeScannerViewModel.swift in Sources */,
+				109EA3352ADA85BE00C4C144 /* ScannerView.swift in Sources */,
+				109EA30B2ADA77D000C4C144 /* BarCodeScannerView.swift in Sources */,
 				109EA3092ADA77D000C4C144 /* BarCodeScannerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -425,11 +441,13 @@
 				DEVELOPMENT_TEAM = 48P68MQAH7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Need permission to scan barcode";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -454,11 +472,13 @@
 				DEVELOPMENT_TEAM = 48P68MQAH7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Need permission to scan barcode";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
